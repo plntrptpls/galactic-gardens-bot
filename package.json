@@ -1,0 +1,38 @@
+{
+  "name": "galactic-gardens-bot",
+  "version": "1.0.0",
+  "description": "Telegram bot for interactive text quests in space gardening setting",
+  "main": "dist/index.js",
+  "scripts": {
+    "start": "node dist/index.js",
+    "start:webhook": "node dist/webhook.js",
+    "dev": "ts-node src/index.ts",
+    "dev:webhook": "ts-node src/webhook.ts",
+    "build": "tsc",
+    "watch": "tsc -w"
+  },
+  "keywords": [
+    "telegram",
+    "bot",
+    "quest",
+    "yandexgpt",
+    "space",
+    "gardening",
+    "grammy"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.7.9",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2",
+    "grammy": "^1.38.3",
+    "sqlite3": "^5.1.7"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.0",
+    "@types/node": "^22.10.2",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.7.2"
+  }
+}
